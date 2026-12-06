@@ -1,0 +1,20 @@
+{
+  "name": "censys",
+  "package": "censys",
+  "version": "1.0.0",
+  "title": "مكتبة censys — مكتبة censys للغة APL للغة APL",
+  "description": "مكتبة censys للغة APL. كلمات عربية للغة APL تلف حزمة censys.",
+  "entry": "censys_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "censys"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "censys"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-censys"
+}
