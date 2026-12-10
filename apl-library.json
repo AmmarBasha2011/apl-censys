@@ -3,7 +3,7 @@
  "package": "censys",
  "version": "1.0.0",
  "title": "مكتبة censys للغة APL",
- "description": "مكتبة censys للغة APL. كلمات عربية للغة APL تلف حزمة censys.",
+ "description": "التعامل مع واجهة Censys بأسماء عربية: مساحات العمل والأصول وإدارتها.",
  "entry": "censys_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
